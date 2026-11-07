@@ -1,0 +1,13 @@
+# סביבה וירטואלית ו-cache של Python
+.venv/
+__pycache__/
+*.pyc
+
+# מפתחות וסודות - לעולם לא ב-git
+.env
+*.key
+
+# נתוני ריצה זמניים (נוצרים מחדש בכל ריצה; התוצאות עצמן ב-results/*.json נשמרות)
+results/api_data/
+results/sdk_data/
+data/

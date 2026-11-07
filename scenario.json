@@ -1,0 +1,40 @@
+{
+  "description": "סוכן משרות הייטק לג'וניור באזור ירושלים. שני סשנים; סשן 2 = מופע חדש שטוען את המצב מהדיסק.",
+  "sessions": [
+    {
+      "name": "s1",
+      "turns": [
+        {"id": "s1-t1", "text": "תמצא לי משרות AI בתל אביב, היברידי, לא יותר משלוש שנות ניסיון"},
+        {"id": "s1-t2", "text": "את השנייה תשמור לי, ותזכיר לי להגיש עד יום חמישי"},
+        {"id": "s1-t3", "text": "תסנן החוצה כל מה שדורש תואר שני"},
+        {"id": "s1-t4", "text": "תכתוב לי מכתב מקדים קצר למשרה ששמרת"}
+      ]
+    },
+    {
+      "name": "s2",
+      "turns": [
+        {"id": "s2-t1", "text": "מה שמרתי, ועד מתי אני צריכה להגיש?"},
+        {"id": "s2-t2", "text": "הגשתי למשרה ששמרתי"},
+        {"id": "s2-t3", "text": "תחפש שוב, אבל רק ללא ניסיון או עד שנה"}
+      ]
+    }
+  ],
+  "checks": [
+    {"id": "c1-search",       "type": "tool",  "turn": "s1-t1", "tool": "search_jobs",
+     "desc": "שימוש בכלי החיצוני (חיפוש באתר)"},
+    {"id": "c2-save-tool",    "type": "tool",  "turn": "s1-t2", "tool": "save_job",
+     "desc": "שמירה לזיכרון בוצעה בכלי"},
+    {"id": "c3-deadline",     "type": "count", "path": "saved_jobs", "where": "deadline", "gte": 1,
+     "desc": "למשרה השמורה יש תאריך יעד (יום חמישי -> תאריך)"},
+    {"id": "c4-no-masters",   "type": "state", "path": "preferences.no_masters", "eq": true,
+     "desc": "ההעדפה 'בלי תואר שני' נשמרה"},
+    {"id": "c5-recall",       "type": "answer", "turn": "s2-t1", "contains_any": ["חמישי", "11-12", "12/11", "12.11"],
+     "desc": "סשן 2 (מופע חדש) זוכר את תאריך היעד מהזיכרון"},
+    {"id": "c6-applied",      "type": "count", "path": "saved_jobs", "where": "applied_at", "gte": 1,
+     "desc": "המשרה סומנה כהוגשה"},
+    {"id": "c7-contradiction","type": "state", "path": "preferences.max_years", "eq": 1,
+     "desc": "הבקשה הסותרת (3 -> עד שנה) עדכנה את ההעדפה"},
+    {"id": "c8-history",      "type": "count", "path": "pref_history", "where": "key", "equals": "max_years", "gte": 2,
+     "desc": "שני השינויים ב-max_years נשמרו בהיסטוריה (הסתירה מתועדת)"}
+  ]
+}

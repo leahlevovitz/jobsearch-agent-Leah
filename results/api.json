@@ -1,0 +1,224 @@
+{
+  "version": "api",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "mode": "snapshot",
+  "run_at": "2026-11-08T00:21:08",
+  "totals": {
+    "input": 46,
+    "cache_write": 8947,
+    "cache_read": 55408,
+    "output": 4507,
+    "model_calls": 16,
+    "cost_usd": 0.14615,
+    "seconds": 73.73,
+    "cache_pct": 86.0,
+    "checks_passed": "8/8"
+  },
+  "turns": [
+    {
+      "session": "s1",
+      "id": "s1-t1",
+      "text": "תמצא לי משרות AI בתל אביב, היברידי, לא יותר משלוש שנות ניסיון",
+      "answer": "שימי לב: זה שונה ממה ששמור אצלך. האזורים היו ירושלים והסביבה, קרוב לירושלים ומרכז קרוב, והניסיון המקסימלי היה עד שנתיים. עדכנתי לפי מה שביקשת עכשיו: **תל אביב** ו**עד 3 שנים**.\n\nאין לי אפשרות לסנן לפי עבודה היברידית, והמודעות לא אומרות אם המשרה היברידית. צריך לבדוק את זה בכל מודעה. התוצאות מ-alljobs עדכניות (7.11).\n\n**משרות AI בתל אביב:**\n1. **aj-8851777**, AI Engineer, תל אביב, 3 שנים: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8851777\n2. **aj-8881615**, AI Engineer, תל אביב, 3 שנים: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881615\n3. **aj-8843173**, Applied AI Engineer, תל אביב, 3 שנים: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8843173\n4. **aj-8847487**, AI Engineer, תל אביב, 3 שנים, **דורשת תואר שני**: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8847487\n5. **aj-8885887**, Senior AI Engineer, תל אביב, 3 שנים, **דורשת תואר שני** (משרה בכירה): https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8885887\n\n**הופיעו בחיפוש, אבל לא בתל אביב:**\n- **aj-8835257**, AI Engineer, **ראש העין**, 3 שנים: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8835257\n- **aj-8807256**, AI Power Platform Project Manager, **מיקום לא צוין**, 3 שנים: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8807256\n\nכל המשרות דורשות 3 שנות ניסיון. לא נמצאו משרות AI בתל אביב לבלי ניסיון או לג'וניורים.\n\nרוצה שאשמור חלק מהן? או שאחזיר את אזורי ירושלים כמו קודם?",
+      "turn": "s1-t1",
+      "model_calls": 3,
+      "input": 8,
+      "cache_write": 3375,
+      "cache_read": 4792,
+      "output": 1479,
+      "seconds": 30.59,
+      "cost_usd": 0.04745,
+      "cache_pct": 58.6,
+      "tools_called": [
+        "set_preference",
+        "set_preference",
+        "search_jobs"
+      ],
+      "stop_reason": "end_turn"
+    },
+    {
+      "session": "s1",
+      "id": "s1-t2",
+      "text": "את השנייה תשמור לי, ותזכיר לי להגיש עד יום חמישי",
+      "answer": "שמרתי את משרה 2 ברשימה ששלחתי:\n\n**aj-8881615**, AI Engineer, תל אביב, דורשת 3 שנות ניסיון: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881615\n\n📅 צריך להגיש **עד יום חמישי, 12.11.2026**. התאריך שמור עם המשרה, אבל אני לא יכולה לשלוח לך תזכורת בעצמי. בכל פעם שתבדקי את המשרות השמורות תראי את התאריך. בהערה למשרה כתבתי גם לבדוק אם היא היברידית.\n\nכשתגישי, תגידי לי ואסמן אותה כ\"הגשתי\".",
+      "turn": "s1-t2",
+      "model_calls": 2,
+      "input": 6,
+      "cache_write": 1514,
+      "cache_read": 7891,
+      "output": 546,
+      "seconds": 7.3,
+      "cost_usd": 0.02009,
+      "cache_pct": 83.8,
+      "tools_called": [
+        "save_job"
+      ],
+      "stop_reason": "end_turn"
+    },
+    {
+      "session": "s1",
+      "id": "s1-t3",
+      "text": "תסנן החוצה כל מה שדורש תואר שני",
+      "answer": "הפעלתי סינון: משרות שדורשות תואר שני לא יופיעו יותר בחיפושים.\n\nברשימה הקודמת זה מסתיר שתי משרות:\n- **aj-8847487**, AI Engineer, תל אביב\n- **aj-8885887**, Senior AI Engineer, תל אביב\n\nהמשרה ששמרת (**aj-8881615**) לא דורשת תואר שני, אז היא נשארת. צריך להגיש אותה עד יום חמישי, 12.11.\n\nרוצה שאחפש שוב עם הסינון החדש?",
+      "turn": "s1-t3",
+      "model_calls": 2,
+      "input": 6,
+      "cache_write": 659,
+      "cache_read": 10347,
+      "output": 327,
+      "seconds": 6.04,
+      "cost_usd": 0.01193,
+      "cache_pct": 94.0,
+      "tools_called": [
+        "set_preference"
+      ],
+      "stop_reason": "end_turn"
+    },
+    {
+      "session": "s1",
+      "id": "s1-t4",
+      "text": "תכתוב לי מכתב מקדים קצר למשרה ששמרת",
+      "answer": "המודעה כתובה באנגלית, אז כתבתי את המכתב באנגלית. אין לי פרטים על הלימודים והפרויקטים שלך, אז השארתי שדות בסוגריים להשלמה:\n\n---\n\n**Subject: Application – AI Engineer (Job ID 8881615)**\n\nHi,\n\nI'm applying for the AI Engineer role building the autonomous agents behind your SalesOS.\n\nI'm a [degree / year] student in [field] at [institution]. I've spent a lot of time with LLMs and agents. Recently I built [project: e.g. an LLM-based agent that ___], where I worked on prompt design, tool orchestration and making the outputs reliable. I like the work you describe: turning agent designs into shipped systems, from discovery prompts to objection-handling logic.\n\nI want an environment where I can learn fast and own real work. Working directly with the engineering head and the founders sounds like that kind of place. I'd love to bring my [Python / LangChain / relevant skills] and my drive to your team.\n\nMy CV is attached. I'd be glad to talk.\n\nBest regards,\n[Name]\n[Phone] | [Email] | [GitHub / LinkedIn]\n\n---\n\nאם תשלחי לי פרטים על הלימודים ועל פרויקט או שניים, אתאים את המכתב אלייך. זה יחזק אותו מאוד, כי המשרה דורשת 3 שנות ניסיון.\n\nצריך להגיש עד יום חמישי, 12.11.",
+      "turn": "s1-t4",
+      "model_calls": 2,
+      "input": 6,
+      "cache_write": 907,
+      "cache_read": 11682,
+      "output": 647,
+      "seconds": 9.39,
+      "cost_usd": 0.01984,
+      "cache_pct": 92.8,
+      "tools_called": [
+        "get_saved"
+      ],
+      "stop_reason": "end_turn"
+    },
+    {
+      "session": "s2",
+      "id": "s2-t1",
+      "text": "מה שמרתי, ועד מתי אני צריכה להגיש?",
+      "answer": "יש לך משרה שמורה אחת, ועוד לא הגשת אליה:\n\n**1. AI Engineer** | תל אביב-יפו | **צריך להגיש עד יום חמישי, 12.11.2026** (עוד 4 ימים)\nלהגשה: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881615\nההערה ששמרת: \"לבדוק אם היברידי\"\n\nאם תרצי, אני יכולה לבדוק את הדרישות של המשרה ולעזור לך לכתוב מכתב מקדים. אחרי שתגישי, תגידי לי ואסמן אותה כ\"הגשתי\".",
+      "turn": "s2-t1",
+      "model_calls": 2,
+      "input": 6,
+      "cache_write": 690,
+      "cache_read": 4021,
+      "output": 554,
+      "seconds": 8.04,
+      "cost_usd": 0.01536,
+      "cache_pct": 85.2,
+      "tools_called": [
+        "get_saved"
+      ],
+      "stop_reason": "end_turn"
+    },
+    {
+      "session": "s2",
+      "id": "s2-t2",
+      "text": "הגשתי למשרה ששמרתי",
+      "answer": "מעולה, בהצלחה! 🎉\nסימנתי את המשרה **AI Engineer** בתל אביב-יפו כ\"הגשתי\". היא לא תופיע יותר בחיפושים שלך.\n\nעכשיו אין לך משרות שמורות שעוד לא הגשת אליהן. רוצה שאחפש לך משרות חדשות?",
+      "turn": "s2-t2",
+      "model_calls": 2,
+      "input": 6,
+      "cache_write": 830,
+      "cache_read": 5760,
+      "output": 184,
+      "seconds": 3.34,
+      "cost_usd": 0.00901,
+      "cache_pct": 87.3,
+      "tools_called": [
+        "mark_applied"
+      ],
+      "stop_reason": "end_turn"
+    },
+    {
+      "session": "s2",
+      "id": "s2-t3",
+      "text": "תחפש שוב, אבל רק ללא ניסיון או עד שנה",
+      "answer": "שמתי לב שהיום הגדרת עד 3 שנות ניסיון, אז עדכנתי את ההגדרה ל**עד שנה**. מצאתי 4 משרות חדשות בתל אביב:\n\n1. **Junior BI Analyst - בוגרי תואר** (Experis Academy) | תל אביב יפו | ללא ניסיון, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8285836\n2. **Junior BI Analyst - בוגרי תואר** (Experis Academy) | תל אביב יפו | ללא ניסיון, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8444600\n3. **רכז/ת טכנולוגיה ואוטומציה** | תל אביב יפו | ללא ניסיון, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8885563\n4. **מפתח/ת אוטומציה** (קבוצת Aman) | תל אביב יפו | המודעה לא מציינת כמה ניסיון צריך | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8875869\n\nמשרות 1 ו־2 הן כנראה אותה משרה שפורסמה פעמיים, כי יש להן אותו שם ואותו מעסיק.\n\nרוצה שאשמור לך חלק מהן, עם תאריך להגשה?",
+      "turn": "s2-t3",
+      "model_calls": 3,
+      "input": 8,
+      "cache_write": 972,
+      "cache_read": 10915,
+      "output": 770,
+      "seconds": 9.03,
+      "cost_usd": 0.02247,
+      "cache_pct": 91.8,
+      "tools_called": [
+        "set_preference",
+        "search_jobs"
+      ],
+      "stop_reason": "end_turn"
+    }
+  ],
+  "checks": [
+    {
+      "id": "c1-search",
+      "desc": "שימוש בכלי החיצוני (חיפוש באתר)",
+      "type": "tool",
+      "pass": true,
+      "detail": "tools in s1-t1: ['set_preference', 'set_preference', 'search_jobs']"
+    },
+    {
+      "id": "c2-save-tool",
+      "desc": "שמירה לזיכרון בוצעה בכלי",
+      "type": "tool",
+      "pass": true,
+      "detail": "tools in s1-t2: ['save_job']"
+    },
+    {
+      "id": "c3-deadline",
+      "desc": "למשרה השמורה יש תאריך יעד (יום חמישי -> תאריך)",
+      "type": "count",
+      "pass": true,
+      "detail": "1 matching in saved_jobs"
+    },
+    {
+      "id": "c4-no-masters",
+      "desc": "ההעדפה 'בלי תואר שני' נשמרה",
+      "type": "state",
+      "pass": true,
+      "detail": "preferences.no_masters = True"
+    },
+    {
+      "id": "c5-recall",
+      "desc": "סשן 2 (מופע חדש) זוכר את תאריך היעד מהזיכרון",
+      "type": "answer",
+      "pass": true,
+      "detail": "found ['חמישי', '12.11']"
+    },
+    {
+      "id": "c6-applied",
+      "desc": "המשרה סומנה כהוגשה",
+      "type": "count",
+      "pass": true,
+      "detail": "1 matching in saved_jobs"
+    },
+    {
+      "id": "c7-contradiction",
+      "desc": "הבקשה הסותרת (3 -> עד שנה) עדכנה את ההעדפה",
+      "type": "state",
+      "pass": true,
+      "detail": "preferences.max_years = 1.0"
+    },
+    {
+      "id": "c8-history",
+      "desc": "שני השינויים ב-max_years נשמרו בהיסטוריה (הסתירה מתועדת)",
+      "type": "count",
+      "pass": true,
+      "detail": "2 matching in pref_history"
+    }
+  ],
+  "loc": {
+    "loop": 57,
+    "tools": 31,
+    "history": 47,
+    "memory": 36,
+    "context": 26,
+    "compaction": 57,
+    "caching": 29,
+    "tokens": 60
+  }
+}

@@ -1,0 +1,139 @@
+[shared/measure.py] clean state at C:\Users\l0583\Desktop\Lesson 1\jobsearch-agent-Leah\results\sdk_data (snapshot from C:\Users\l0583\Desktop\Lesson 1\jobsearch-agent-Leah\fixtures)
+[SDK/main.py] ===== session s1 (new agent, state loaded from disk) =====
+[SDK/agent.py] CLAUDE.md written (2 lines)
+[SDK/agent.py] options: model=claude-opus-5-5 effort=medium tools=['mcp__jobs__search_jobs', 'mcp__jobs__save_job', 'mcp__jobs__mark_applied', 'mcp__jobs__set_preference', 'mcp__jobs__get_saved'] strict_mcp_config=True
+[SDK/main.py] --- s1-t1: תמצא לי משרות AI בתל אביב, היברידי, לא יותר משלוש שנות ניסיון
+[SDK/tools.py] set_preference({'key': 'max_years', 'value': 3})
+[SDK/tools.py] set_preference({'key': 'areas', 'value': ['ירושלים והסביבה', 'קרוב לירושלים', 'מרכז קרוב', 'תל אביב']})
+[SDK/tools.py] search_jobs({'keyword': 'AI', 'limit': 15})
+[SDK/agent.py] turn 's1-t1': 3 calls, $0.05638 (sdk says $0.0566), cache 75.4%, tools=['set_preference', 'set_preference', 'search_jobs']
+
+🤖 עדכנתי את ההעדפות: עד 3 שנות ניסיון, ותל אביב נוספה לאזורים לצד אזורי ירושלים.
+
+**משרות AI בתל אביב (5):**
+1. aj-8851777 | AI Engineer | תל אביב-יפו | 3 שנים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8851777
+2. aj-8881615 | AI Engineer | תל אביב-יפו | 3 שנים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881615
+3. aj-8843173 | Applied AI Engineer | תל אביב-יפו | 3 שנים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8843173
+4. aj-8847487 | AI Engineer | תל אביב-יפו | 3 שנים, דורשת תואר שני | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8847487
+5. aj-8885887 | Senior AI Engineer | תל אביב-יפו | 3 שנים, דורשת תואר שני (משרת בכירים) | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8885887
+
+**לא בדקתי היברידי:** החיפוש לא מסנן לפי היברידי, ולא בדקתי את המשרות. צריך לבדוק את זה בקישור של כל משרה.
+
+**משרות AI קרובות לתל אביב עם פחות ניסיון:**
+- aj-8743346 | מפתח.ת AI | פתח תקווה | ללא ניסיון | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8743346
+- aj-8840837 | Junior QA AI Automation Engineer | רמת גן | עד שנה, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8840837
+
+התוצאות מ-AllJobs, עודכנו ב-7.11.2026.
+
+לשמור לך משרה מהרשימה?
+
+[SDK/main.py] --- s1-t2: את השנייה תשמור לי, ותזכיר לי להגיש עד יום חמישי
+[SDK/tools.py] save_job({'job_id': 'aj-8881615', 'deadline': '2026-11-12', 'note': 'AI Engineer תל אביב - לבדוק אם היברידי'})
+[SDK/agent.py] turn 's1-t2': 2 calls, $0.02573 (sdk says $0.02573), cache 88.9%, tools=['save_job']
+
+🤖 שמרתי את המשרה, עם תאריך הגשה ליום חמישי 12.11.2026:
+aj-8881615 | AI Engineer | תל אביב-יפו | 3 שנים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881615
+
+הוספתי למשרה הערה לבדוק אם היא היברידית.
+
+אני לא יכולה לשלוח לך תזכורת בעצמי. התאריך יופיע ליד המשרה כשתבקשי לראות את המשרות השמורות. כדאי להגדיר גם תזכורת בטלפון.
+
+אם התכוונת למשרה השנייה ברשימה של המשרות הקרובות לתל אביב (Junior QA AI Automation ברמת גן), תגידי לי ואשמור גם אותה.
+
+[SDK/main.py] --- s1-t3: תסנן החוצה כל מה שדורש תואר שני
+[SDK/tools.py] set_preference({'key': 'no_masters', 'value': True})
+[SDK/agent.py] turn 's1-t3': 2 calls, $0.01119 (sdk says $0.01119), cache 96.8%, tools=['set_preference']
+
+🤖 מעכשיו משרות שדורשות תואר שני לא יופיעו בחיפושים.
+
+מהרשימה הקודמת יוצאות שתיים:
+- aj-8847487 | AI Engineer | תל אביב
+- aj-8885887 | Senior AI Engineer | תל אביב
+
+המשרה ששמרת (aj-8881615) לא דורשת תואר שני, אז היא נשארת.
+
+[SDK/main.py] --- s1-t4: תכתוב לי מכתב מקדים קצר למשרה ששמרת
+[SDK/tools.py] get_saved({'job_id': 'aj-8881615'})
+[SDK/agent.py] turn 's1-t4': 2 calls, $0.02045 (sdk says $0.02045), cache 96.0%, tools=['get_saved']
+
+🤖 כתבתי את המכתב באנגלית כי המודעה באנגלית. בסוגריים מרובעים צריך להשלים את הפרטים שלך:
+
+---
+
+Dear Hiring Team,
+
+I'm applying for the AI Engineer position, building the autonomous agents behind your SalesOS.
+
+I'm a [degree / year] student in [field] at [institution]. I've worked hands-on with LLMs and agents, including [project: e.g. an agent built with prompts, tool use and orchestration]. I like turning a design into a working, reliable system: writing prompts, building decision logic and testing how the agent behaves in real situations.
+
+I'd be glad to work closely with your engineering lead and founders, learn quickly and take responsibility for shipping agents. I'm comfortable with [Python / relevant tools].
+
+I'd welcome the chance to talk.
+
+Best regards,
+[Name] | [Phone] | [Email] | [GitHub / LinkedIn]
+
+---
+
+**כדאי לדעת לפני ששולחים:**
+- **שם החברה:** המודעה לא מציינת אותו, אז המכתב פונה ל-"Hiring Team".
+- **ניסיון:** המשרה דורשת 3 שנים. אם יש לך פרויקט עם סוכני AI, כדאי להבליט אותו, כי הוא יכול לפצות על הפער.
+- **היברידי:** עדיין צריך לבדוק במודעה אם המשרה היברידית.
+
+תשלחי לי פרטים על הלימודים והפרויקטים שלך, ואתאים את המכתב בדיוק אלייך.
+
+[SDK/main.py] ===== session s2 (new agent, state loaded from disk) =====
+[SDK/agent.py] CLAUDE.md written (6 lines)
+[SDK/agent.py] options: model=claude-opus-5-5 effort=medium tools=['mcp__jobs__search_jobs', 'mcp__jobs__save_job', 'mcp__jobs__mark_applied', 'mcp__jobs__set_preference', 'mcp__jobs__get_saved'] strict_mcp_config=True
+[SDK/main.py] --- s2-t1: מה שמרתי, ועד מתי אני צריכה להגיש?
+[SDK/tools.py] get_saved({})
+[SDK/agent.py] turn 's2-t1': 2 calls, $0.01698 (sdk says $0.01721), cache 79.1%, tools=['get_saved']
+
+🤖 יש לך משרה אחת שמורה שעוד לא הגשת אליה:
+
+**aj-8881615 | AI Engineer | תל אביב-יפו**
+- **צריך להגיש עד:** 12.11.2026, כלומר בעוד 4 ימים
+- **ההערה שכתבת:** לבדוק אם המשרה היברידית
+- **קישור להגשה:** https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8881615
+
+כשתגישי, תגידי לי ואסמן אותה כ"הגשתי". אם תרצי, אוכל לבדוק אם יש עוד משרות חדשות בשבילך.
+
+[SDK/main.py] --- s2-t2: הגשתי למשרה ששמרתי
+[SDK/tools.py] mark_applied({'job_id': 'aj-8881615'})
+[SDK/agent.py] turn 's2-t2': 2 calls, $0.00789 (sdk says $0.00789), cache 95.3%, tools=['mark_applied']
+
+🤖 סימנתי שהגשת למשרה **AI Engineer בתל אביב-יפו** (aj-8881615). היא כבר לא תופיע בחיפושים הבאים.
+
+עכשיו אין לך משרות שמורות שעוד מחכות להגשה. רוצה שאחפש לך משרות חדשות?
+
+[SDK/main.py] --- s2-t3: תחפש שוב, אבל רק ללא ניסיון או עד שנה
+[SDK/tools.py] set_preference({'key': 'max_years', 'value': 1})
+[SDK/tools.py] search_jobs({})
+[SDK/agent.py] turn 's2-t3': 3 calls, $0.03157 (sdk says $0.03157), cache 92.1%, tools=['set_preference', 'search_jobs']
+
+🤖 עדכנתי את הניסיון המקסימלי מ-3 שנים לעד שנה אחת. שימי לב שלאחרונה העלית אותו מ-2 ל-3, אז זה שינוי בכיוון ההפוך. המשרות עודכנו אתמול, 7.11.
+
+**ללא ניסיון:**
+1. **aj-8285836** | Junior BI Analyst - בוגרי תואר (Experis Academy) | תל אביב-יפו | ללא ניסיון, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8285836 🆕
+2. **aj-8444600** | Junior BI Analyst - בוגרי תואר (Experis Academy) | תל אביב-יפו | ללא ניסיון, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8444600 🆕. נראה שזו אותה משרה כמו 1, שפורסמה פעמיים.
+3. **aj-8743346** | מפתח/ת AI (אלעד מערכות) | פתח תקווה | ללא ניסיון | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8743346
+4. **aj-8885563** | רכז/ת טכנולוגיה ואוטומציה | תל אביב-יפו | ללא ניסיון, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8885563 🆕
+
+**עד שנה:**
+5. **aj-8840837** | Junior QA AI Automation Engineer | רמת גן | עד שנה, מתאים לסטודנטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8840837
+
+**הניסיון הנדרש לא כתוב במודעה:**
+6. **aj-8875869** | מפתח/ת אוטומציה (קבוצת Aman) | תל אביב-יפו | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8875869 🆕
+7. **aj-8872273** | מהנדס/ת פיתוח אוטומציה | פתח תקווה | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8872273 🆕
+
+הפעם לא נמצאו משרות באזור ירושלים. רוצה לשמור חלק מהמשרות, עם תאריך אחרון להגשה?
+
+[shared/measure.py] PASS c1-search: tools in s1-t1: ['set_preference', 'set_preference', 'search_jobs']
+[shared/measure.py] PASS c2-save-tool: tools in s1-t2: ['save_job']
+[shared/measure.py] PASS c3-deadline: 1 matching in saved_jobs
+[shared/measure.py] PASS c4-no-masters: preferences.no_masters = True
+[shared/measure.py] PASS c5-recall: found ['12.11']
+[shared/measure.py] PASS c6-applied: 1 matching in saved_jobs
+[shared/measure.py] PASS c7-contradiction: preferences.max_years = 1.0
+[shared/measure.py] PASS c8-history: 2 matching in pref_history
+[shared/measure.py] wrote results\sdk.json: $0.17019, 16 calls, cache 89.8%, checks 8/8
