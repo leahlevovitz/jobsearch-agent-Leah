@@ -1,5 +1,7 @@
 # סוכן משרות הייטק לג'וניור: Messages API מול Claude Agent SDK
 
+[![tests](https://github.com/leahlevovitz/jobsearch-agent-Leah/actions/workflows/tests.yml/badge.svg)](https://github.com/leahlevovitz/jobsearch-agent-Leah/actions/workflows/tests.yml)
+
 סוכן AI שמחפש משרות **פיתוח, Data, AI ואוטומציה** עד שנתיים ניסיון, באזור ירושלים ובמרכז הקרוב. לכל משרה הוא מחזיר מספר, דרישת ניסיון וקישור להגשה, ובין סשנים הוא זוכר העדפות, משרות שמורות ותאריכי יעד להגשה.
 
 הסוכן נבנה **פעמיים**, על אותו קוד דומיין:

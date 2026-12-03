@@ -121,10 +121,10 @@ def parse_experience(text: str) -> float | None:
         return STRONG_YEARS
     if _ENTRY.search(text):              # בוגרי תואר / משרה ראשונה
         return 0.0
+    if _ADVANTAGE.search(text):          # ניסיון מוזכר רק כ"יתרון" -> לא חובה (גם במשרת ג'וניור)
+        return 0.0
     if _LITTLE.search(text) or _JUNIOR.search(text):
         return 1.0
-    if _ADVANTAGE.search(text):          # ניסיון מוזכר רק כ"יתרון" -> לא חובה
-        return 0.0
     return None
 
 

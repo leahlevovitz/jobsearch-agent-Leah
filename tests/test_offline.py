@@ -235,6 +235,17 @@ class TestJobs(unittest.TestCase):
         for t, want in cases.items():
             self.assertEqual(parse_experience(t), want, t)
 
+    def test_junior_with_experience_as_advantage(self):
+        """נמצא בבדיקה על כל הצילום: "ג'וניור" נבדק לפני "יתרון", אז ניסיון שהוא רק יתרון יצא שנה."""
+        self.assertEqual(parse_experience("מהנדס ביצוע ג'וניור. נסיון עד שנה-יתרון"), 0)
+        self.assertEqual(parse_experience("מפתח/ת ג'וניור"), 1)
+
+    def test_title_level_follows_stated_requirement(self):
+        """"Software Engineer II" היא דרגת כניסה: המודעה דורשת שנה, וזה מה שצריך לצאת."""
+        from shared.jobs import job_experience
+        self.assertEqual(job_experience("Software Engineer II, Mobile iOS",
+                                         "Minimum qualifications: 1 year of experience with software development"), 1)
+
     def test_masters_hybrid_fields(self):
         from shared.jobs import needs_masters, is_hybrid, in_fields
         self.assertTrue(needs_masters("דרישות: תואר שני במדעי המחשב"))
